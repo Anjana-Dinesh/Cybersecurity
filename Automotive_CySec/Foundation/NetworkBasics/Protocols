@@ -1,0 +1,32 @@
+TCP/IP (Transmission Control Protocol/Internet Protocol):
+_________________________________________________________
+
+TCP/IP is the core set of communication rules that lets devices send and receive data across the internet and local networks.
+TCP sets up connection (via a three-way handshake), numbers and orders segments, checks for errors, and confirms receipt so complete files or pages arrive intact. (Reliability Manager that splits data into packets and keeps them in order and asks for retransmission if anything drops)
+IP addresses and routes packets across networks (using IPv4 and IPv6) without guaranteeing order or delivery on its own. (Address and Routing system that gets the packets to the right destination)
+
+A TCP/IP port number is a 16-bit number from 0 to 65535.
+
+UDP (User Datagram Protocol):
+_____________________________
+
+UDP is a fast, connectionless transport-layer protocol that sends data (datagrams) over a network without setting up a connection or guaranteeing delivery. (Fire and forget). It prioritizes low latency and minimal overhead over reliability.
+UDP doesn't use a single fixed port number. It uses 0 to 65535.
+
+HTTP (HyperText Transfer Protocol):
+___________________________________
+
+HTTP is an application-layer protocol that lets clients-like web browsers or apps request and receive web resources (such as HTML pages, images, and API data_ from servers over the internet. 
+Port number 80.
+
+HTTPS (HyperText Transfer Protocol Secure):
+___________________________________________
+HTTPS is the encrypted version of HTTP that protects data travelling between the browser and a website over port 443 by default.
+Port number 443.
+
+
+DNS (Domain Name System):
+_________________________
+
+DNS is the internet's directory that translates human-readable (like google.com)  domain names into numeric IP addresses (like 192.0.2.44) that computers use to connect.
+Port number 43
