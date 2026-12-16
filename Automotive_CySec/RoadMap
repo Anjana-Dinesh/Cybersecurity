@@ -1,0 +1,220 @@
+_______________________________________________________________________________
+| 1     | Foundational Knowledge                                              |
+_______________________________________________________________________________
+| 1.1   | Computer Science Basics                                             |
+|_____________________________________________________________________________|
+| 1.1.1 | Programming Skills | Python for Automation                          |
+|       |                    | C/C++ for embedded systems                     |
+|       |                    | Bash Scripting for system automation           |
+|-----------------------------------------------------------------------------|
+| 1.1.2 | Tools              | Visual Studio Code                             |
+|       |                    | GCC Compiler                                   |
+|-----------------------------------------------------------------------------|
+| 1.1.3 | Operating System   | Focus on Linux (Ubuntu, Kali Linux)            |
+|       |                    | Window Internals                               |
+|       |                    | File systems                                   |
+|       |                    | Process Management                             |
+|       |                    | Shell Scripting                                |
+|_____________________________________________________________________________|
+| 1.2   | Network Basics                                                      |
+|_____________________________________________________________________________|
+| 1.2.1 | Core Protocols     | TCP/IP                                         |
+|       |                    | UDP                                            |
+|       |                    | HTTP/HTTPs                                     |
+|       |                    | DNS                                            |
+|-----------------------------------------------------------------------------|
+| 1.2.2 | Tools              | Wireshark for packet analysis                  |
+|       |                    | BurpSuite for web request interception         |
+|       |                    | NMAP for network scanning                      |
+|_____________________________________________________________________________|
+| 1.3   | Cybersecurity Fundamentals                                          |
+|_____________________________________________________________________________|
+| 1.3.1 | Key Concepts       | CIA Triad                                      |
+|       |                    | Authentication                                 |
+|       |                    | Authorization                                  |
+|       |                    | Basics of ISO/SAE 21434                        |
+|-----------------------------------------------------------------------------|
+| 1.3.2 | Threat Models      | STRIDE                                         |
+|       |                    | Common Vulnerability Scoring System (CVSS)     |
+|       |                    | OWASP Threat Modeling                          |
+|_____________________________________________________________________________|
+| 1.4   | Automotive Basics                                                   |
+|_____________________________________________________________________________|
+| 1.4.1 | Automotive Protocols| CAN                                           |
+|       |                     | ISO/TP                                        |
+|       |                     | UDS                                           | 
+|       |                     | LIN                                           | 
+|       |                     | FlexRay                                       |
+|       |                     | Automotive Ethernet                           |
+|-----------------------------------------------------------------------------|
+| 1.4.2 | Tools               | CANalyzer             |                       |
+|       |                     | CANoe                 |                       |
+|       |                     | BusMaster             | Any one paid tool     | 
+|       |                     | SavvyCAN              |      at least         |
+|       |                     | PCANView              |                       |
+|       |                     | CAN-utils             |                       |
+|-----------------------------------------------------------------------------|
+| 1.4.3 | ECU Architecture    | Structure/Vehicle architecture                |
+|       |                     | ECU (E.g. PTC, Telematics, etc.) functions    |
+_______________________________________________________________________________
+| 2     | Intermediate Skills                                                 |
+_______________________________________________________________________________
+| 2.1   | Secure Development Practices                                        |
+|_____________________________________________________________________________|
+| 2.1.1 | Secure Coding     | Input validation                                |
+|       |                   | Memory safety                                   |
+|       |                   | Buffer overflow protection                      |
+|-----------------------------------------------------------------------------|
+| 2.1.2 | Encryption        | AES                                             |
+|       |                   | RSA                                             |
+|       |                   | TLS for secure communication                    |
+|_____________________________________________________________________________|
+| 2.2   | Automotive Protocols                                                |
+|_____________________________________________________________________________|
+| 2.2.1 | In-depth study    | Error handling and arbitration in CAN, ISO/TP   |
+|-----------------------------------------------------------------------------|
+| 2.2.2 | Tools             | CANalyzer                                       |
+|       |                   | CANoe                                           |
+|       |                   | BusMaster                                       | 
+|       |                   | SavvyCAN                                        |
+|_____________________________________________________________________________|
+| 2.3   | Threat Modelind (TARA)                                              |
+|_____________________________________________________________________________|
+| 2.3.1 | Focus Areas       | Asset identification                            |
+|       |                   | Attack path analysis                            |
+|       |                   | Risk prioritization                             |
+|       |                   | Actionable security controls                    |
+|_____________________________________________________________________________|
+| 2.4   | Regulations and Standards                                           |
+|_____________________________________________________________________________|
+| 2.4.1 | ISO/SAE 21434     | Explore lifecycle risk management               |
+|-----------------------------------------------------------------------------|
+| 2.4.2 | UN R155           | Cyber Security Management System (CSMS)         |
+|-----------------------------------------------------------------------------|
+| 2.4.3 | UN R156           | Software Update Management System (SUMS)        |
+_______________________________________________________________________________
+| 3     | Advanced Skills                                                     |
+_______________________________________________________________________________
+| 3.1   | Penetration Testing                                                 |
+|_______|_____________________________________________________________________|
+| 3.1.1 | CAN bus pentesting| Replay attacks                                  |
+|       |                   | Message injection                               |
+|       |                   | DoS attacks                                     |
+|       |                   | Analyze ISO/TP                                  |
+|-------|---------------------------------------------------------------------|
+|3.1.1.1| Tools             | CANoe                                           |
+|       |                   | CANutils                                        |
+|       |                   | ICSin for practice                              |
+|-------|---------------------------------------------------------------------|
+| 3.1.2 | UDS               | UDS 0x27 (Secure Access), 0x29 (Authentication) |
+|       |                   | 0x22 (Read data by identifier) and more         |
+|-------|---------------------------------------------------------------------|
+|3.1.2.1| Tools             | CANoe                                           |
+|       |                   | CANutils                                        |
+|       |                   | python-can/python-uds library                   |
+|       |                   | UDS in Scapy                                    |
+|       |                   | Other open-source tools                         | 
+|       |                   | PlayUDS for practicing UDS                      |
+|_______|______________________________________________________________________
+| 3.2   | Cryptography                                                        |
+|_______|_____________________________________________________________________|
+| 3.2.1 | Secure Boot       | PKI                                             |
+|       |                   | Hashing algorithms                              |
+|       |                   | secure firmware validation                      |
+|-------|---------------------------------------------------------------------|
+| 3.2.2 | Key Management    | Symmetric (AES) key management                  |
+|       |                   | Asymmetric (RSA) key management                 |
+|-------|---------------------------------------------------------------------|
+| 3.2.3 | Tools             | OpenSSL                                         |
+|       |                   | GnuPG for cryptographic operations              |
+|_______|______________________________________________________________________
+| 3.3   | Hardware and Embedded Hacking                                       |
+|_______|_____________________________________________________________________|
+| 3.3.1 | Low-level communi-| UART: serial commnication & debug messages      |
+|       |  cation protocol  | SPI/I2C: iter-device communication in ECUs      |
+|-------|---------------------------------------------------------------------|
+| 3.3.2 | Debug Interfaces  | JTAG/SWD: Hardware debugging & firmware         |
+|       |                   |                 extraction                      |
+|-------|---------------------------------------------------------------------|
+| 3.3.3 | Tools             | OpenOCD                                         |
+|       |                   | Bus Pirate                                      |
+|       |                   | Logic Analyzer                                  |
+|_______|______________________________________________________________________
+| 3.4   | Firmware Analysis                                                   |
+|_______|_____________________________________________________________________|
+| 3.4.1 | FW Reverse Engg.  | Extract and analyze firmware from chip          |
+|-------|---------------------------------------------------------------------|
+|3.4.1.1| Tools             | GDB                                             |
+|       |                   | pwndbg                                          |
+|       |                   | radare2                                         |
+|       |                   | Ghidra                                          |
+|       |                   | Binary Ninja                                    |
+|       |                   | pwntools                                        |
+|-------|---------------------------------------------------------------------|
+| 3.4.2 | Binary reverse    | Analyze binaries for vulnerabilities            | 
+|       |  Engineering      |          like buffer overflows                  |
+|       |                   | Format string                                   |
+|       |                   | Hardcoded keys                                  |
+|-------|---------------------------------------------------------------------|
+|3.4.1.1| Tools             | GDB                                             |
+|       |                   | pwndbg                                          |
+|       |                   | radare2                                         |
+|       |                   | Ghidra                                          |
+|       |                   | Binary Ninja                                    |
+|       |                   | pwntools                                        |
+_______________________________________________________________________________
+| 4     | Specialized Roles                                                   |
+_______________________________________________________________________________
+| 4.1   | Automotive Security Analyst                                         |
+|_______|_____________________________________________________________________|
+| 4.1.1 | Responsibilities | Threat Detection                                 |
+|       |                  | Incident Response                                |
+|       |                  | Vulnerability Assessments                        |
+|-------|---------------------------------------------------------------------|
+| 4.1.2 | Tools            | SIEM platforms (Splunk, ELK stack, etc.)         |
+|_______|_____________________________________________________________________|
+| 4.2   | Automotive Penetration Tester                                       |
+|_____________________________________________________________________________|
+| 4.2.1 | Responsibilities | Exploit in-vehicle networks (CAN, UDS, etc.)     |
+|       |                  | Exploit HMI systems                              |
+|       |                  | Exploit wireless communications                  |
+|       |                  | Exploit RF protocols                             |
+|       |                  | Exploit hardware vulnerabilities in ECU          |
+|-------|---------------------------------------------------------------------|
+| 4.2.2 | Activities       | Vulnerability assessment                         |
+|       |                  | Fuzzing                                          |
+|       |                  | Exploitation                                     |
+|       |                  | Privilege escalation                             |
+|       |                  | Mitigations                                      |
+|_______|_____________________________________________________________________|
+| 4.3   | Automotive Cybersecurity Consultant                                 |
+|_____________________________________________________________________________|
+| 4.3.1 | Responsibilities | Advise on secure design & compliance with stds   |
+|-------|---------------------------------------------------------------------|
+| 4.3.2 | Focus            | Risk Management                                  |
+|       |                  | Secure Architecture                              |
+|       |                  | Gap Analysis                                     |
+|       |                  | Secure Controls                                  |
+|       |                  | TARA -> ISO/SAE 21434, WP29                      |
+|       |                  | NHTSA best practices                             |
+|_______|_____________________________________________________________________|
+| 4.4   | Automotive Cybersecurity Engineer                                   |
+|_____________________________________________________________________________|
+| 4.4.1 | Responsibilities | Develop secure systems                           |
+|       |                  | Implement cryptographic algorithms               |
+|-------|---------------------------------------------------------------------|
+| 4.4.2 | Focus            | Secure coding                                    |
+|       |                  | Secure Boot                                      |
+|       |                  | Secure Communication (SecOC)                     |
+|       |                  | Cryptography                                     |
+|       |                  | Embedded systems                                 |
+_______________________________________________________________________________
+| 5     | Future Learnings                                                    |
+_______________________________________________________________________________
+| 5.1.1 | Advanced Topics  | AI/ML for anomaly detection                      |
+|       |                  | 5G and V2X (Vehicle to everything)               |
+|-------|---------------------------------------------------------------------|
+| 5.1.2 | Certifications   | CEH                                              |
+|       |                  | OSCP                                             |
+|       |                  | ISO/SAE 21434                                    |
+_______________________________________________________________________________
